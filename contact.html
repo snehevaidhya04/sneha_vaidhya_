@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | 100SMILES Dental Care</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <div class="header-top">
+        <img src="images/logo.png" alt="100SMILES Dental Care" class="logo">
+        <div class="clinic-name">100SMILES Dental Care</div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Team</a></li>
+            <li><a href="services.html">Services & Technology</a></li>
+            <li><a href="promotions.html">Promotions</a></li>
+            <li><a href="contact.html">Book Now</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section class="hero" style="padding:80px 20px;">
+            <h1>Book Your Appointment</h1>
+            <p>Easy online booking • Same-day appointments available</p>
+        </section>
+
+        <div class="form-container">
+            <h2 style="text-align:center; color:#007bff; margin-bottom:30px;">Online Booking Form</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <input type="text" id="name" required>
+                    <label for="name">Full Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required>
+                    <label for="email">Email Address</label>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" required pattern="[0-9]{10}">
+                    <label for="phone">Phone Number</label>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="date" required>
+                    <label for="date">Preferred Date</label>
+                </div>
+                <div class="form-group">
+                    <select id="service" required>
+                        <option value="">Select Service</option>
+                        <option>Check-Up & Clean</option>
+                        <option>Pediatric Visit</option>
+                        <option>Orthodontics</option>
+                        <option>Implants</option>
+                        <option>Whitening</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="4"></textarea>
+                    <label for="message">Message (optional)</label>
+                </div>
+                <button type="submit">Book Appointment Now</button>
+            </form>
+        </div>
+
+        <div style="text-align:center; padding:40px; background:#f0f8ff;">
+            <p style="font-size:1.3rem;">Or call us directly: <a href="tel:0750005599" style="color:#007bff; font-weight:bold;">07 5000 5599</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 100SMILES Dental Care • 33 Fantail St, Razole QLD • 07 5000 5599</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
